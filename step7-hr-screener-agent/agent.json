@@ -1,0 +1,11 @@
+{
+  "model": "gpt-4o-mini",
+  "provider": "openai",
+  "servers": [
+    {
+      "type": "stdio",
+      "command": "python",
+      "args": ["C:/Users/Elie/Downloads/workshop-mcp-agents/step7-hr-screener-agent/server.py"]
+    }
+  ]
+}
